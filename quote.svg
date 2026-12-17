@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 150" width="960" height="150" role="img" aria-label="Quote: Start wrong, update often, converge on something true.">
+<style>text{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}</style>
+<rect width="960" height="150" rx="14" fill="#121a2e" stroke="#24304d"/>
+<text x="40" y="46" font-size="13" fill="#8da2cf">"""</text>
+<text x="40" y="84" font-size="22" font-weight="700" fill="#d6e2ff">Start wrong, update often,</text>
+<text x="40" y="114" font-size="22" font-weight="700" fill="#ffb454">converge on something true.</text>
+<text x="40" y="138" font-size="13" fill="#8da2cf">"""</text>
+<text x="920" y="138" font-size="12" fill="#5ad1ff" text-anchor="end">w = w - lr * grad</text>
+</svg>

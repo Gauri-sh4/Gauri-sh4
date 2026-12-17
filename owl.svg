@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="Owl mascot">
+<style>.e{transform-box:fill-box;transform-origin:center;animation:bl 5s infinite}@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style>
+<polygon points="48,52 62,18 86,46" fill="#121a2e" stroke="#5ad1ff" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="152,52 138,18 114,46" fill="#121a2e" stroke="#5ad1ff" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="100" cy="125" rx="66" ry="80" fill="#121a2e" stroke="#5ad1ff" stroke-width="3"/>
+<path d="M70 150 l10 8 10-8 M90 150 l10 8 10-8 M110 150 l10 8 10-8 M80 172 l10 8 10-8 M100 172 l10 8 10-8" fill="none" stroke="#24304d" stroke-width="3" stroke-linecap="round" transform="translate(-0,6)"/>
+<g class="e"><circle cx="72" cy="94" r="25" fill="#0b1020" stroke="#ffb454" stroke-width="3"/><circle cx="72" cy="94" r="10" fill="#d6e2ff"/></g>
+<g class="e"><circle cx="128" cy="94" r="25" fill="#0b1020" stroke="#ffb454" stroke-width="3"/><circle cx="128" cy="94" r="10" fill="#d6e2ff"/></g>
+<polygon points="92,112 108,112 100,130" fill="#ffb454"/>
+<path d="M82 204 v10 M92 204 v10 M108 204 v10 M118 204 v10" stroke="#ffb454" stroke-width="3" stroke-linecap="round"/>
+</svg>

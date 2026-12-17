@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" width="960" height="190" role="img" aria-label="Gaurisha Malhotra, AI and ML engineer">
+<style>
+text{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;}
+.cur{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cur{animation:none}}
+</style>
+<rect width="960" height="190" rx="14" fill="#0b1020" stroke="#24304d"/>
+<circle cx="28" cy="26" r="5" fill="#24304d"/><circle cx="46" cy="26" r="5" fill="#24304d"/><circle cx="64" cy="26" r="5" fill="#24304d"/>
+<text x="90" y="30" font-size="12" fill="#8da2cf">~/gaurisha/train.py</text>
+<text x="40" y="82" font-size="14" fill="#8da2cf">$ python whoami.py</text>
+<text x="40" y="128" font-size="40" font-weight="700" fill="#d6e2ff">Gaurisha Malhotra</text>
+<text x="40" y="162" font-size="15" fill="#ffb454">B.Tech AI/ML, GPA 9.08. Deep learning, optimizers, LLM reliability.</text>
+<rect class="cur" x="456" y="104" width="14" height="28" fill="#5ad1ff"/>
+
+</svg>
