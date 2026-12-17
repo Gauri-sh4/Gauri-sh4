@@ -4,7 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gaurisha--malhotra-0b1020?style=for-the-badge&logo=linkedin&logoColor=5ad1ff&labelColor=121a2e&color=24304d)](https://www.linkedin.com/in/gaurisha-malhotra-a37183301)
 [![GitHub](https://img.shields.io/badge/GitHub-Gauri--sh4-0b1020?style=for-the-badge&logo=github&logoColor=ffb454&labelColor=121a2e&color=24304d)](https://github.com/Gauri-sh4)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-publications-0b1020?style=for-the-badge&logo=googlescholar&logoColor=5ad1ff&labelColor=121a2e&color=24304d)](https://scholar.google.com/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-publications-0b1020?style=for-the-badge&logo=googlescholar&logoColor=5ad1ff&labelColor=121a2e&color=24304d)](https://scholar.google.com/citations?user=MKn0OqMAAAAJ&hl=en)
 <!-- [![Website](https://img.shields.io/badge/Website-visit-0b1020?style=for-the-badge&logo=googlechrome&logoColor=ffb454&labelColor=121a2e&color=24304d)](https://YOUR-WEBSITE) -->
 
 </div>
